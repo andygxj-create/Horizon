@@ -1,5 +1,11 @@
-# Horizon 每日速递 - 2026-12-29
+---
+layout: default
+title: "Horizon Summary: 2026-12-29 (ZH)"
+date: 2026-12-29
+lang: zh
+---
 
+{% raw %}
 > 从 135 条内容中筛选出 15 条重要资讯。
 
 ---
@@ -284,4 +290,4 @@ rss · 华尔街见闻 · 12月28日 12:06
 **标签**: `#Bank of Japan`, `#monetary policy`, `#interest rates`, `#inflation`, `#yen`
 
 ---
-
+{% endraw %}
